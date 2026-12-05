@@ -21,10 +21,10 @@ function changlang(){
     let weekh = document.querySelector("#weekh");
     let weekp = document.querySelector("#weekp");
     let weekb = document.querySelector("#weekb");
-    //let of Coming Soon
-    let soonh = document.querySelector("#soonh");
-    let soonp = document.querySelector("#soonp");
-    let soonb = document.querySelector("#soonb");
+    //lets of Shapes
+    let shapeh = document.querySelector("#shapeh");
+    let shapep = document.querySelector("#shapep");
+    let shapeb = document.querySelector("#shapeb");
     //lets of Dev
     let tavfa = document.querySelector("#tavfa");
     let namefa = document.querySelector("#namefa");
@@ -52,10 +52,10 @@ function changlang(){
         weekh.innerHTML = "Weekly Schedule";
         weekp.innerHTML = "My School Weekly Schedule";
         weekb.innerHTML = "Link";
-        //English Coming Soon
-        soonh.innerHTML = "Soon";
-        soonp.innerHTML = "Soon";
-        soonb.innerHTML = "Soon";
+        //English Shape
+        shapeh.innerHTML = "Shapes";
+        shapep.innerHTML = "Perimeter and Area of Shapes";
+        shapeb.innerHTML = "Link";
         //English Dev
         taven.innerHTML = "Development By";
         nameen.innerHTML = "Ali Asgharian" + "❤️";
@@ -82,10 +82,10 @@ function changlang(){
         weekh.innerHTML = "برنامه هفتگی";
         weekp.innerHTML = "برنامه هفتگی مدرسه من";
         weekb.innerHTML = "لینک";
-        //Persian Coming Soon
-        soonh.innerHTML = "به زودی";
-        soonp.innerHTML = "به زودی";
-        soonb.innerHTML = "به زودی";
+        //Persian Shape
+        shapeh.innerHTML = "شکل ها";
+        shapep.innerHTML = "محیط و مساحت شکل ها";
+        shapeb.innerHTML = "لینک"
         //Persian Dev 
         tavfa.innerHTML = "ساخته شده توسط";
         namefa.innerHTML =  "❤️" + " علی اصغریان";
