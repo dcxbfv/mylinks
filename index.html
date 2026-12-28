@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" id="html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Links</title>
+    <link rel="icon" href="icon.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="toastAnimation.css">
+    <link rel="stylesheet" href="buttonHover.css">
+</head>
+<body>
+    <header>
+        <select id="language">
+            <option value="fa">فارسی 🇮🇷</option>
+            <option value="en">English 🇬🇧</option>
+        </select>
+
+        <select id="copyOrOpen">
+            <option value="open" id="open"></option>
+            <option value="copy" id="copy"></option>
+        </select>
+    </header>
+
+    <main>
+        <div class="main" id="calculator">
+            <h2 id="calculatorHeader"></h2>
+            <p id="calculatorP"></p>
+            <p id="calculatorSticker" class="sticker">➕ ✖️ ➗</p>
+            <button id="calculatorBtn" class="Button" data-message=""></button>
+        </div>
+
+        <div class="main" id="RPS">
+            <h2 id="rpsHeader"></h2>
+            <P id="rpsP"></P>
+            <p id="rpsSticker" class="sticker">🪨 📄 ✂️</p>
+            <button id="rpsBtn" class="Button" data-message=""></button>
+        </div>
+
+        <div class="main" id="time">
+            <h2 id="timeHeader"></h2>
+            <p id="timeP"></p>
+            <p id="timeSticker" class="sticker">⏰ 🕗 ⌚</p>
+            <button id="timeBtn" class="Button" data-message=""></button>
+        </div>
+
+        <div class="main" id="even">
+            <h2 id="evenHeader"></h2>
+            <p id="evenP"></p>
+            <p id="evenSticker">2️ 🤖 🖥️</p>
+            <button id="evenBtn" class="Button" data-message=""></button>
+        </div>
+
+        <div class="main" id="week">
+            <h2 id="weekHeader"></h2>
+            <p id="weekP"></p>
+            <p id="weekSticker" class="sticker">🏫 📚 😃</p>
+            <button id="weekBtn" class="Button" data-message=""></button>
+        </div>
+
+        <div class="main" id="shapes">
+            <h2 id="shapesHeader"></h2>
+            <p id="shapesP"></p>
+            <p id="shapesSticker" class="sticker">⭕ ⬜ 🔴</p>
+            <button id="shapesBtn" class="Button" data-message=""></button>
+        </div>
+
+        <div id="toast"></div>
+    </main>
+
+    <footer>
+        <p id="dev"></p>
+    </footer>
+
+    <script src="variables.js"></script>
+    <script src="changeLanguage.js"></script>
+    <script src="links.js"></script>
+</body>
+</html>

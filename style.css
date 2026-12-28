@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Vazirmatn', sans-serif;
+    color: #fff;
+       background:radial-gradient(
+        circle at 15% 75%,
+        #001F3F,
+        transparent 24%
+    ),
+    radial-gradient(
+        circle at 90% 35%,
+        #0066CC,
+        transparent 25%
+    ),
+    radial-gradient(
+        circle at 70% 100%,
+        #5B3A9E,
+        transparent 27%
+    ),
+    radial-gradient(
+        circle at 7.5% 10%,
+        #5E7CFF,
+        transparent 28%
+    ),
+    linear-gradient(135deg, #004e92, #302b63, #0f0c29);
+    background-attachment: fixed;
+}
+
+header {
+    width: 100%;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+select {
+    padding: 10px 16px;
+    border: 1px solid #a855f7;
+    border-radius: 12px;
+    background: #17102e;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    box-shadow: 0 0 10px #a855f755;
+    transition: 0.3s;
+}
+
+select:hover,
+select:focus {
+    border-color: #22d3ee;
+    box-shadow: 0 0 15px #22d3ee88;
+}
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 45px auto;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.main {
+    min-height: 220px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    background:
+        linear-gradient(#1c1c1c, #2c2c2c) padding-box,
+        conic-gradient(
+            from var(--angle),
+            teal,
+            yellow,
+            lime,
+            teal
+        ) border-box;
+
+    border: 4px solid transparent;
+    border-radius: 25px;
+
+    text-align: center;
+    animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        --angle: 360deg;
+    }
+}
+
+.main:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(#1c1c1c, #1c1c1c) padding-box,
+        conic-gradient(from var(--angle),
+            black,
+            gray,
+            whitesmoke,
+            black) border-box;
+}
+
+/* text shadows */
+#calculator p , #calculator h2 {
+    text-shadow: 0px 0px 50px green,
+                 0px 0px 10px green,
+                 0px 0px 20px green;
+}
+#RPS p , #RPS h2 {
+    text-shadow: 0px 0px 50px red,
+                 0px 0px 10px red,
+                 0px 0px 20px red;
+}
+#time p , #time h2 {
+    text-shadow: 0px 0px 50px yellow,
+                 0px 0px 10px yellow,
+                 0px 0px 20px yellow;
+}
+#even p , #even h2 {
+    text-shadow: 0px 0px 50px plum,
+                 0px 0px 10px plum,
+                 0px 0px 20px plum;
+}
+#week p , #week h2 {
+    text-shadow: 0px 0px 50px aqua,
+                 0px 0px 10px aqua,
+                 0px 0px 20px aqua;
+}
+#shapes p , #shapes h2 {
+    text-shadow: 0px 0px 50px springgreen,
+                 0px 0px 10px springgreen,
+                 0px 0px 20px springgreen;
+}
+
+/* buttons  */
+#calculator button {
+    background: linear-gradient(135deg, black, green) padding-box, 
+    conic-gradient(
+        from var(--angle),
+        green,
+        black,
+        green
+    ) border-box;
+}
+#RPS button {
+    background: linear-gradient(135deg, black, red) padding-box,
+    conic-gradient(
+        from var(--angle),
+        red,
+        black,
+        red
+    ) border-box;
+}
+#time button {
+    background: linear-gradient(135deg, black, yellow) padding-box,
+    conic-gradient(
+        from var(--angle),
+        yellow,
+        black,
+        yellow
+    ) border-box;
+}
+#even button {
+    background: linear-gradient(135deg, black, plum) padding-box,
+    conic-gradient(
+        from var(--angle),
+        plum,
+        black,
+        plum
+    ) border-box;
+}
+#week button {
+    background: linear-gradient(135deg, black, teal) padding-box,
+    conic-gradient(
+        from var(--angle),
+        teal,
+        black,
+        teal
+    ) border-box;
+}
+#shapes button {
+    background: linear-gradient(135deg, black, springgreen) padding-box,
+    conic-gradient(
+        from var(--angle),
+        springgreen,
+        black,
+        springgreen
+    ) border-box;
+}
+
+.Button {
+    padding: 10px;
+    margin-top: 5px;
+
+    border: 4px solid transparent;
+    border-radius: 70px;
+
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+
+    animation:spin 3s linear infinite;
+    transition: transform 0.4s ease;
+}
+
+.Button:hover {
+    color: white;
+    transform: scale3d(1.2, 1.2, 1)
+}
+
+.Button:active {
+    transform: scale(0.95);
+}
+
+.sticker {
+    font-size: 23px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: yellowgreen;
+    font-size: 17px;
+    animation:dev 3s ease infinite;
+    text-shadow: 0 0 10px greenyellow,
+                 0 0 20px greenyellow;
+}
+@keyframes dev{
+    to {
+        transform: rotatey(360deg);
+    }
+}
+
+/* responsive */
+@media (max-width: 850px) {
+    main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    main {
+        width: 90%;
+        margin: 25px auto;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .main {
+        min-height: 210px;
+    }
+}
