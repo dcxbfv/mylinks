@@ -49,7 +49,7 @@ function links() {
     rpsBtn.dataset.message = rpsLink
     timeBtn.dataset.message = timeLink
     evenBtn.dataset.message = evenLink
-    weekBtn.dataset.message = rpsLink
+    weekBtn.dataset.message = weekLink
     shapesBtn.dataset.message = shapesLink
 }
 
